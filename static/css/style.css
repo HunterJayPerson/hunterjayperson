@@ -110,6 +110,12 @@ header {
     transform: scale(1.05); /* Slight zoom on hover */
 }
 
+/* The rounded box clips the browser's own focus ring, so draw one inside it for keyboard users */
+.project-image-container a:focus-visible .project-image {
+    outline: 3px solid var(--link-color);
+    outline-offset: -3px;
+}
+
 .project-details {
     flex: 1;
 }
